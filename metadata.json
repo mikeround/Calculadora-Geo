@@ -1,0 +1,11 @@
+{
+  "name": "NEW// Calculadora Geométrica Universal IA *",
+  "description": "Calculadora geométrica avanzada para Círculos, Cuadrados, Triángulos y más. Cálculo en tiempo real, visualización interactiva y análisis de variaciones.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
